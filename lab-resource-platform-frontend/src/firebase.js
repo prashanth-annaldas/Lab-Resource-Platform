@@ -2,7 +2,6 @@ import { initializeApp } from "firebase/app";
 import { getMessaging, isSupported } from "firebase/messaging";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyAWo3aqdWRx9GRRxcqPB3_2zEhG-4XX6pY",
   authDomain: "lab-resource-platform-bee0d.firebaseapp.com",
   projectId: "lab-resource-platform-bee0d",
   storageBucket: "lab-resource-platform-bee0d.firebasestorage.app",
